@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "books": [
+    {
+      "id": "dollar-voyageur",
+      "path": "content/books/dollar-voyageur",
+      "cover": "assets/ill-0.jpg",
+      "ageGroup": {
+        "min": 5,
+        "max": 10
+      },
+      "themes": [
+        "finance-personnelle",
+        "entraide"
+      ],
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "defaultLanguage": "fr",
+      "title": {
+        "fr": "Le mystère du dollar voyageur",
+        "en": "The Mystery of the Traveling Dollar"
+      },
+      "subtitle": {
+        "fr": "Une aventure de Léo et Emma • Tome 1",
+        "en": "An adventure with Léo and Emma • Book 1"
+      },
+      "coverAlt": {
+        "fr": "Léo et Emma découvrent une pièce dans le parc",
+        "en": "Léo and Emma find a coin in the park"
+      },
+      "covers": {
+        "fr": "assets/cover-fr.jpg"
+      }
+    }
+  ]
+}

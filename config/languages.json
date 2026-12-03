@@ -1,0 +1,107 @@
+{
+  "default": "fr-CA",
+  "uiFallback": "fr",
+  "locales": [
+    {
+      "code": "fr-CA",
+      "base": "fr",
+      "label": "Français (Canada)",
+      "dir": "ltr",
+      "enabled": true
+    },
+    {
+      "code": "fr-FR",
+      "base": "fr",
+      "label": "Français (France)",
+      "dir": "ltr",
+      "enabled": true
+    },
+    {
+      "code": "en-US",
+      "base": "en",
+      "label": "English (US)",
+      "dir": "ltr",
+      "enabled": true
+    },
+    {
+      "code": "en-GB",
+      "base": "en",
+      "label": "English (UK)",
+      "dir": "ltr",
+      "enabled": true
+    },
+    {
+      "code": "es-ES",
+      "base": "es",
+      "label": "Español (España)",
+      "dir": "ltr",
+      "enabled": false
+    },
+    {
+      "code": "es-419",
+      "base": "es",
+      "label": "Español (Latinoamérica)",
+      "dir": "ltr",
+      "enabled": false
+    },
+    {
+      "code": "pt-BR",
+      "base": "pt",
+      "label": "Português (Brasil)",
+      "dir": "ltr",
+      "enabled": false
+    },
+    {
+      "code": "ar",
+      "base": "ar",
+      "label": "العربية",
+      "dir": "rtl",
+      "enabled": false
+    },
+    {
+      "code": "de-DE",
+      "base": "de",
+      "label": "Deutsch",
+      "dir": "ltr",
+      "enabled": false
+    },
+    {
+      "code": "it-IT",
+      "base": "it",
+      "label": "Italiano",
+      "dir": "ltr",
+      "enabled": false
+    }
+  ],
+  "regionFallback": {
+    "fr": {
+      "CA": "fr-CA",
+      "*": "fr-FR"
+    },
+    "en": {
+      "GB": "en-GB",
+      "AU": "en-GB",
+      "NZ": "en-GB",
+      "IE": "en-GB",
+      "ZA": "en-GB",
+      "IN": "en-GB",
+      "*": "en-US"
+    },
+    "es": {
+      "ES": "es-ES",
+      "*": "es-419"
+    },
+    "pt": {
+      "*": "pt-BR"
+    },
+    "ar": {
+      "*": "ar"
+    },
+    "de": {
+      "*": "de-DE"
+    },
+    "it": {
+      "*": "it-IT"
+    }
+  }
+}

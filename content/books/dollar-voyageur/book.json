@@ -1,0 +1,435 @@
+{
+  "id": "dollar-voyageur",
+  "version": "5.0.0",
+  "schema": 1,
+  "defaultLanguage": "fr",
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "ageGroup": {
+    "min": 5,
+    "max": 10
+  },
+  "themes": [
+    "finance-personnelle",
+    "entraide"
+  ],
+  "cover": "ill-0",
+  "illustrations": {
+    "ill-0": "assets/ill-0.jpg",
+    "ill-1": "assets/ill-1.jpg",
+    "ill-2": "assets/ill-2.jpg",
+    "ill-3": "assets/ill-3.jpg",
+    "ill-4": "assets/ill-4.jpg",
+    "ill-5": "assets/ill-5.jpg",
+    "ill-6": "assets/ill-6.jpg",
+    "cover-fr": "assets/cover-fr.jpg"
+  },
+  "audio": {},
+  "pages": [
+    {
+      "id": "p1",
+      "illustration": "ill-0",
+      "interaction": {
+        "type": "reveal"
+      }
+    },
+    {
+      "id": "p2",
+      "illustration": "ill-1",
+      "interactions": [
+        {
+          "type": "hidden-objects",
+          "objects": [
+            {
+              "id": "coin",
+              "x": 22,
+              "y": 72,
+              "emoji": "🪙",
+              "size": 1.1
+            },
+            {
+              "id": "key",
+              "x": 70,
+              "y": 58,
+              "emoji": "🔑"
+            },
+            {
+              "id": "glove",
+              "x": 46,
+              "y": 30,
+              "emoji": "🧤"
+            }
+          ],
+          "decoys": [
+            {
+              "x": 12,
+              "y": 30,
+              "emoji": "🌳",
+              "size": 2
+            },
+            {
+              "x": 82,
+              "y": 25,
+              "emoji": "🌷"
+            },
+            {
+              "x": 60,
+              "y": 80,
+              "emoji": "🐌"
+            },
+            {
+              "x": 35,
+              "y": 55,
+              "emoji": "🍂"
+            },
+            {
+              "x": 88,
+              "y": 75,
+              "emoji": "🪨"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "illustration": "ill-1",
+      "interaction": {
+        "type": "sum",
+        "target": 200,
+        "currency": "CAD",
+        "items": [
+          {
+            "id": "a",
+            "value": 100
+          },
+          {
+            "id": "b",
+            "value": 100
+          },
+          {
+            "id": "c",
+            "value": 200
+          },
+          {
+            "id": "d",
+            "value": 25
+          }
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "illustration": "ill-2",
+      "interactions": [
+        {
+          "type": "piggybank",
+          "target": 500,
+          "currency": "CAD",
+          "coins": [
+            {
+              "id": "c1",
+              "value": 100,
+              "slot": "coin"
+            },
+            {
+              "id": "c2",
+              "value": 200,
+              "slot": "coin"
+            },
+            {
+              "id": "c025",
+              "value": 25,
+              "slot": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "illustration": "ill-3",
+      "interaction": {
+        "type": "choice",
+        "options": [
+          {
+            "id": "help",
+            "correct": true
+          },
+          {
+            "id": "quit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p6",
+      "illustration": "ill-4",
+      "interaction": {
+        "type": "choice",
+        "options": [
+          {
+            "id": "n2"
+          },
+          {
+            "id": "n3",
+            "correct": true
+          },
+          {
+            "id": "n7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p7",
+      "illustration": "ill-5",
+      "interactions": [
+        {
+          "type": "choice",
+          "options": [
+            {
+              "id": "spend"
+            },
+            {
+              "id": "save",
+              "correct": true
+            },
+            {
+              "id": "share"
+            }
+          ]
+        },
+        {
+          "type": "dragdrop",
+          "zones": [
+            {
+              "id": "spend"
+            },
+            {
+              "id": "save"
+            },
+            {
+              "id": "share"
+            }
+          ],
+          "items": [
+            {
+              "id": "candy",
+              "emoji": "🍬",
+              "target": "spend"
+            },
+            {
+              "id": "bike",
+              "emoji": "🚲",
+              "target": "save"
+            },
+            {
+              "id": "gift",
+              "emoji": "🎁",
+              "target": "share"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "illustration": "ill-4"
+    },
+    {
+      "id": "p9",
+      "illustration": "ill-6",
+      "interaction": {
+        "type": "reveal"
+      }
+    },
+    {
+      "id": "p10",
+      "illustration": "ill-0",
+      "interactions": [
+        {
+          "type": "shop",
+          "budget": 500,
+          "currency": "CAD",
+          "saveMin": 100,
+          "items": [
+            {
+              "id": "muffin",
+              "price": 200,
+              "emoji": "🧁",
+              "need": true
+            },
+            {
+              "id": "milk",
+              "price": 150,
+              "emoji": "🥛"
+            },
+            {
+              "id": "juice",
+              "price": 250,
+              "emoji": "🧃"
+            },
+            {
+              "id": "bread",
+              "price": 300,
+              "emoji": "🥖"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "illustration": "ill-4",
+      "interactions": [
+        {
+          "type": "memory",
+          "pairs": [
+            {
+              "id": "coin",
+              "emoji": "🪙"
+            },
+            {
+              "id": "jar",
+              "emoji": "🫙"
+            },
+            {
+              "id": "bike",
+              "emoji": "🚲"
+            },
+            {
+              "id": "seed",
+              "emoji": "🌱"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "illustration": "ill-3",
+      "interactions": [
+        {
+          "type": "matching",
+          "pairs": [
+            {
+              "id": "bake",
+              "left": {
+                "emoji": "🥖"
+              },
+              "right": {
+                "emoji": "🌾"
+              }
+            },
+            {
+              "id": "bike",
+              "left": {
+                "emoji": "🚲"
+              },
+              "right": {
+                "emoji": "🛞"
+              }
+            },
+            {
+              "id": "plant",
+              "left": {
+                "emoji": "🌻"
+              },
+              "right": {
+                "emoji": "💧"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "illustration": "ill-5",
+      "interactions": [
+        {
+          "type": "picture-choice",
+          "options": [
+            {
+              "id": "time",
+              "emoji": "👨‍👧",
+              "correct": true
+            },
+            {
+              "id": "toy",
+              "emoji": "🧸"
+            },
+            {
+              "id": "candy",
+              "emoji": "🍭"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "pages": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "icon": "🪙",
+      "map": {
+        "x": 16,
+        "y": 72
+      }
+    },
+    {
+      "id": "ch2",
+      "pages": [
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "icon": "🍂",
+      "map": {
+        "x": 40,
+        "y": 38
+      }
+    },
+    {
+      "id": "ch3",
+      "pages": [
+        "p7",
+        "p8",
+        "p9"
+      ],
+      "icon": "🫙",
+      "map": {
+        "x": 66,
+        "y": 68
+      }
+    },
+    {
+      "id": "ch4",
+      "pages": [
+        "p10",
+        "p11",
+        "p12",
+        "p13"
+      ],
+      "icon": "🎮",
+      "map": {
+        "x": 84,
+        "y": 28
+      }
+    }
+  ],
+  "map": {
+    "background": null
+  },
+  "covers": {
+    "fr": "cover-fr"
+  }
+}

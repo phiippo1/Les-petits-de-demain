@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "title": "Le mystère du dollar voyageur",
+    "subtitle": "Une aventure de Léo et Emma • Tome 1",
+    "description": "Une histoire à lire, à écouter et à jouer !",
+    "objectives": [
+      "Comprendre que l’argent peut être gagné, dépensé, économisé ou partagé",
+      "Découvrir que les plus beaux trésors ne s’achètent pas toujours"
+    ]
+  },
+  "alts": {
+    "ill-0": "Léo et Emma découvrent une pièce dans le parc",
+    "ill-1": "Léo et Emma, debout côte à côte",
+    "ill-2": "Léo, sac au dos, montre du doigt un lac et une montagne pendant qu’Emma sourit",
+    "ill-3": "Léo construit une cabane à oiseaux avec un marteau pendant qu’Emma l’observe",
+    "ill-4": "Léo et Emma plantent une jeune pousse dans la terre",
+    "ill-5": "Léo et Emma lisent un grand livre sous une tente éclairée de lumières",
+    "ill-6": "Léo et Emma observent une coccinelle avec une loupe",
+    "cover-fr": "Léo et Emma explorent une carte avec un dollar magique"
+  },
+  "pages": {
+    "p1": {
+      "title": "Un trésor sous le banc",
+      "text": "Samedi matin, Léo cherche un trésor. Emma cherche un escargot. Soudain, quelque chose brille sous un banc.\n— Un dollar ! Je suis riche !\n— Riche de quoi ? D’une moitié de muffin ? répond Emma en riant.",
+      "interaction": {
+        "button": "🪙 Découvrir le dollar",
+        "feedback": "Bravo, tu as trouvé une pièce !"
+      }
+    },
+    "p2": {
+      "title": "À qui est ce dollar ?",
+      "text": "Maman les accompagne pour demander aux gens du parc si quelqu’un a perdu une pièce. Personne ne la réclame. Ils la confient à maman.\n— Et si on découvrait comment l’argent voyage ? propose Emma.",
+      "interactions": [
+        {
+          "prompt": "Aide Léo et Emma à retrouver les objets perdus dans le parc !",
+          "objects": {
+            "coin": "Une pièce",
+            "key": "Une clé",
+            "glove": "Un gant"
+          },
+          "found": "Bien vu !",
+          "hint": "Regarde bien… un objet brille par ici !"
+        }
+      ]
+    },
+    "p3": {
+      "title": "Le secret de la boulangère",
+      "text": "À la boulangerie, Nora sort des pains tout chauds.\n— Les gens me paient pour mon travail. Avec cet argent, je peux acheter de la farine et préparer d’autres pains.\nEmma aperçoit un muffin à deux dollars. Maman lui donne des pièces pour payer.",
+      "interaction": {
+        "items": {
+          "a": "1 $",
+          "b": "1 $",
+          "c": "2 $",
+          "d": "25 ¢"
+        },
+        "feedback": {
+          "exact": "Bravo ! Exactement 2 $ !",
+          "low": "Encore un peu !",
+          "high": "Un peu trop !"
+        }
+      }
+    },
+    "p4": {
+      "title": "Une grande idée",
+      "text": "Léo rêve d’un vélo. Mais un dollar ne suffit pas ! Sur le chemin du retour, les enfants aperçoivent leur voisine qui ramasse des feuilles. Avec maman, ils lui proposent de l’aider.\n— Cinq dollars pour votre travail, ça vous va ? demande la voisine.\nMarché conclu !",
+      "interactions": [
+        {
+          "prompt": "Mets exactement 5 $ dans la tirelire de Léo.",
+          "coins": {
+            "c1": "1 $",
+            "c2": "2 $",
+            "c025": "25 ¢"
+          },
+          "over": "Oups, c’est trop ! On recommence.",
+          "done": "Bravo ! 5 $ dans la tirelire !"
+        }
+      ]
+    },
+    "p5": {
+      "title": "La catastrophe des feuilles",
+      "text": "Le sac se déchire. Une rafale emporte les feuilles partout !\n— On n’y arrivera jamais ! soupire Léo.\nEmma remarque de la ficelle dans leur panier.\n— On peut demander à maman de nous aider à réparer le sac !",
+      "interaction": {
+        "options": {
+          "help": "Demander de l’aide",
+          "quit": "Abandonner"
+        },
+        "feedback": {
+          "help": "Bonne idée ! Ensemble, on trouve des solutions.",
+          "quit": "On peut essayer une autre solution avant d’abandonner."
+        }
+      }
+    },
+    "p6": {
+      "title": "Cinq dollars bien gagnés",
+      "text": "Ils terminent leur travail. La voisine leur remet cinq dollars. Léo les compte fièrement.\n— Si on avait acheté un nouveau sac à deux dollars, il nous resterait combien ? demande Emma.",
+      "interaction": {
+        "options": {
+          "n2": "2 $",
+          "n3": "3 $",
+          "n7": "7 $"
+        },
+        "correct": "Bravo ! 5 − 2 = 3.",
+        "incorrect": "Essaie encore !"
+      }
+    },
+    "p7": {
+      "title": "Les trois pots",
+      "text": "À la maison, ils décorent trois pots : dépenser, économiser et partager. Ils décident ensemble de garder trois dollars pour leur projet, un pour un petit plaisir et un pour aider quelqu’un.\n— Mon vélo se rapproche ! dit Léo.",
+      "interactions": [
+        {
+          "options": {
+            "spend": "Dépenser",
+            "save": "Économiser",
+            "share": "Partager"
+          },
+          "correct": "Exact ! Ce pot aide Léo à acheter son vélo plus tard.",
+          "incorrect": "Ce pot est utile aussi, mais lequel aide à préparer un achat futur ?"
+        },
+        {
+          "prompt": "Glisse chaque objet dans le bon pot.",
+          "zones": {
+            "spend": "Dépenser",
+            "save": "Économiser",
+            "share": "Partager"
+          },
+          "items": {
+            "candy": "Un bonbon",
+            "bike": "Le vélo de Léo",
+            "gift": "Un cadeau pour grand-papa"
+          },
+          "correct": "Bien placé !",
+          "incorrect": "Hmm, pas dans ce pot. Réessaie !",
+          "done": "Les trois pots sont prêts !"
+        }
+      ]
+    },
+    "p8": {
+      "title": "Le trésor qui ne coûte rien",
+      "text": "Le lendemain, ils aident grand-papa à arroser ses fleurs, sans demander d’argent. Il leur raconte ses premières aventures à vélo.\n— Tu sais, Emma, dit Léo, je crois que j’ai trouvé un autre trésor.\n— Lequel ?\n— Le temps qu’on passe ensemble !"
+    },
+    "p9": {
+      "title": "Ton passeport vers demain",
+      "text": "Tu as suivi le voyage du dollar ! Tu sais maintenant que l’argent peut être gagné, dépensé, économisé ou partagé. Et que les plus beaux trésors ne s’achètent pas toujours.\nAvec un adulte, dessine un projet qui te tient à cœur. Comment pourrais-tu économiser pour le réaliser ?",
+      "interaction": {
+        "button": "🏅 Recevoir mon badge",
+        "feedback": "Félicitations ! Tu es un explorateur de l’argent !"
+      }
+    },
+    "p10": {
+      "title": "Le petit marché",
+      "text": "Nora tient un petit marché. Léo a 5 $ en poche. Il veut un muffin pour Emma, et il aimerait garder au moins 1 $ pour son vélo.",
+      "interactions": [
+        {
+          "prompt": "Choisis ce que Léo achète sans dépasser son budget.",
+          "items": {
+            "muffin": "Muffin",
+            "milk": "Lait",
+            "juice": "Jus",
+            "bread": "Baguette"
+          },
+          "pay": "Payer",
+          "over": "Ça dépasse le budget de Léo !",
+          "missing": "Léo voulait un muffin pour Emma !",
+          "save": "Il faut garder au moins 1 $ pour le vélo !",
+          "ok": "Bien calculé ! Léo garde de l’argent pour son vélo."
+        }
+      ]
+    },
+    "p11": {
+      "title": "Le jeu des trésors",
+      "text": "Emma sort des cartes de son sac. Retrouve les paires de trésors !",
+      "interactions": [
+        {
+          "prompt": "Retourne deux cartes à la fois et trouve les paires.",
+          "pairs": {
+            "coin": "Une pièce",
+            "jar": "Un pot",
+            "bike": "Un vélo",
+            "seed": "Une pousse"
+          },
+          "done": "Toutes les paires sont trouvées !"
+        }
+      ]
+    },
+    "p12": {
+      "title": "Qui a besoin de quoi ?",
+      "text": "Pour faire du pain, il faut de la farine. Pour faire pousser une fleur, il faut de l’eau. Relie chaque chose à ce dont elle a besoin !",
+      "interactions": [
+        {
+          "prompt": "Touche une image à gauche, puis son partenaire à droite.",
+          "left": {
+            "bake": "Du pain",
+            "bike": "Un vélo",
+            "plant": "Une fleur"
+          },
+          "right": {
+            "bake": "De la farine",
+            "bike": "Une roue",
+            "plant": "De l’eau"
+          },
+          "correct": "Bonne association !",
+          "incorrect": "Ce n’est pas la bonne paire.",
+          "pickFirst": "Touche d’abord une image à gauche.",
+          "done": "Tout est bien relié !"
+        }
+      ]
+    },
+    "p13": {
+      "title": "Le plus beau trésor",
+      "text": "Ce soir, Léo et Emma lisent sous la tente. Léo demande : « Quel est le trésor qui ne s’achète pas ? »",
+      "interactions": [
+        {
+          "prompt": "Quel trésor ne coûte rien du tout ?",
+          "options": {
+            "time": "Le temps en famille",
+            "toy": "Un jouet",
+            "candy": "Des bonbons"
+          },
+          "correct": "Oui ! Le temps passé ensemble est un vrai trésor.",
+          "incorrect": "Ça s’achète… cherche encore !"
+        }
+      ]
+    }
+  },
+  "chapters": {
+    "ch1": {
+      "title": "Le dollar trouvé",
+      "mission": "Découvre comment l’argent circule : trouve, compte et comprends."
+    },
+    "ch2": {
+      "title": "Gagner son argent",
+      "mission": "Aide la voisine et apprends que l’argent se gagne en travaillant."
+    },
+    "ch3": {
+      "title": "Les trois pots",
+      "mission": "Dépenser, économiser, partager : range chaque chose dans le bon pot."
+    },
+    "ch4": {
+      "title": "Défis bonus",
+      "mission": "Fais un petit marché, trouve les paires et relie les idées !"
+    }
+  }
+}

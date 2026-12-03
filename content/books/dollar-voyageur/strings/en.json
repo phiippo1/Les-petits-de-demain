@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "title": "The Mystery of the Traveling Dollar",
+    "subtitle": "An adventure with Léo and Emma • Book 1",
+    "description": "A story to read, listen to and play!",
+    "objectives": [
+      "Understand that money can be earned, spent, saved or shared",
+      "Discover that the best treasures can’t always be bought"
+    ]
+  },
+  "alts": {
+    "ill-0": "Léo and Emma find a coin in the park",
+    "ill-1": "Léo and Emma standing side by side",
+    "ill-2": "Léo, wearing a backpack, points at a lake and a mountain while Emma smiles",
+    "ill-3": "Léo builds a birdhouse with a hammer while Emma watches",
+    "ill-4": "Léo and Emma plant a young sprout in the soil",
+    "ill-5": "Léo and Emma read a big book in a tent lit with string lights",
+    "ill-6": "Léo and Emma look at a ladybug through a magnifying glass",
+    "cover-fr": "Léo and Emma explore a map with a magical dollar"
+  },
+  "pages": {
+    "p1": {
+      "title": "A Treasure Under the Bench",
+      "text": "On Saturday morning, Léo is hunting for treasure. Emma is hunting for a snail. Suddenly, something shiny glints under a bench.\n— A dollar! I’m rich!\n— Rich in what? Half a muffin? Emma answers, laughing.",
+      "interaction": {
+        "button": "🪙 Discover the dollar",
+        "feedback": "Well done, you found a coin!"
+      }
+    },
+    "p2": {
+      "title": "Whose Dollar Is This?",
+      "text": "Mom goes with them to ask the people in the park if anyone lost a coin. Nobody claims it. They hand it to Mom.\n— What if we found out how money travels? Emma suggests.",
+      "interactions": [
+        {
+          "prompt": "Help Léo and Emma find the lost items in the park!",
+          "objects": {
+            "coin": "A coin",
+            "key": "A key",
+            "glove": "A glove"
+          },
+          "found": "Nice spot!",
+          "hint": "Look closely… something is shining over here!"
+        }
+      ]
+    },
+    "p3": {
+      "title": "The Baker’s Secret",
+      "text": "At the bakery, Nora is taking out warm loaves of bread.\n— People pay me for my work. With that money, I can buy flour and bake more bread.\nEmma spots a two-dollar muffin. Mom gives her coins to pay for it.",
+      "interaction": {
+        "items": {
+          "a": "$1",
+          "b": "$1",
+          "c": "$2",
+          "d": "25¢"
+        },
+        "feedback": {
+          "exact": "Great job! Exactly $2!",
+          "low": "A little more!",
+          "high": "A bit too much!"
+        }
+      }
+    },
+    "p4": {
+      "title": "A Big Idea",
+      "text": "Léo dreams of a bike. But one dollar is not enough! On the way home, the children see their neighbor raking leaves. With Mom, they offer to help her.\n— Five dollars for your work, how does that sound? asks the neighbor.\nDeal!",
+      "interactions": [
+        {
+          "prompt": "Put exactly $5 in Léo’s piggy bank.",
+          "coins": {
+            "c1": "$1",
+            "c2": "$2",
+            "c025": "25¢"
+          },
+          "over": "Oops, that’s too much! Let’s start over.",
+          "done": "Great job! $5 in the piggy bank!"
+        }
+      ]
+    },
+    "p5": {
+      "title": "The Leaf Disaster",
+      "text": "The bag tears. A gust of wind blows leaves everywhere!\n— We’ll never manage! Léo sighs.\nEmma notices some string in their basket.\n— We can ask Mom to help us fix the bag!",
+      "interaction": {
+        "options": {
+          "help": "Ask for help",
+          "quit": "Give up"
+        },
+        "feedback": {
+          "help": "Good idea! Together, we can find solutions.",
+          "quit": "We can try another solution before giving up."
+        }
+      }
+    },
+    "p6": {
+      "title": "Five Dollars Well Earned",
+      "text": "They finish their work. The neighbor hands them five dollars. Léo counts them proudly.\n— If we had bought a new bag for two dollars, how much would we have left? asks Emma.",
+      "interaction": {
+        "options": {
+          "n2": "$2",
+          "n3": "$3",
+          "n7": "$7"
+        },
+        "correct": "Great job! 5 − 2 = 3.",
+        "incorrect": "Try again!"
+      }
+    },
+    "p7": {
+      "title": "The Three Jars",
+      "text": "At home, they decorate three jars: spend, save and share. Together they decide to keep three dollars for their project, one for a little treat and one to help someone.\n— My bike is getting closer! says Léo.",
+      "interactions": [
+        {
+          "options": {
+            "spend": "Spend",
+            "save": "Save",
+            "share": "Share"
+          },
+          "correct": "Exactly! This jar helps Léo buy his bike later.",
+          "incorrect": "This jar is useful too, but which one helps prepare for a future purchase?"
+        },
+        {
+          "prompt": "Drag each item into the right jar.",
+          "zones": {
+            "spend": "Spend",
+            "save": "Save",
+            "share": "Share"
+          },
+          "items": {
+            "candy": "A candy",
+            "bike": "Léo’s bike",
+            "gift": "A gift for Grandpa"
+          },
+          "correct": "Well placed!",
+          "incorrect": "Hmm, not in that jar. Try again!",
+          "done": "All three jars are ready!"
+        }
+      ]
+    },
+    "p8": {
+      "title": "The Treasure That Costs Nothing",
+      "text": "The next day, they help Grandpa water his flowers, without asking for money. He tells them about his first bike adventures.\n— You know, Emma, says Léo, I think I found another treasure.\n— Which one?\n— The time we spend together!"
+    },
+    "p9": {
+      "title": "Your Passport to Tomorrow",
+      "text": "You followed the dollar’s journey! Now you know that money can be earned, spent, saved or shared. And that the best treasures can’t always be bought.\nWith an adult, draw a project that matters to you. How could you save up to make it happen?",
+      "interaction": {
+        "button": "🏅 Get my badge",
+        "feedback": "Congratulations! You’re a money explorer!"
+      }
+    },
+    "p10": {
+      "title": "The Little Market",
+      "text": "Nora runs a little market. Léo has $5 in his pocket. He wants a muffin for Emma, and he would like to keep at least $1 for his bike.",
+      "interactions": [
+        {
+          "prompt": "Choose what Léo buys without going over his budget.",
+          "items": {
+            "muffin": "Muffin",
+            "milk": "Milk",
+            "juice": "Juice",
+            "bread": "Baguette"
+          },
+          "pay": "Pay",
+          "over": "That’s over Léo’s budget!",
+          "missing": "Léo wanted a muffin for Emma!",
+          "save": "He needs to keep at least $1 for the bike!",
+          "ok": "Well calculated! Léo keeps some money for his bike."
+        }
+      ]
+    },
+    "p11": {
+      "title": "The Treasure Game",
+      "text": "Emma takes some cards out of her bag. Find the pairs of treasures!",
+      "interactions": [
+        {
+          "prompt": "Flip two cards at a time and find the pairs.",
+          "pairs": {
+            "coin": "A coin",
+            "jar": "A jar",
+            "bike": "A bike",
+            "seed": "A sprout"
+          },
+          "done": "All the pairs are found!"
+        }
+      ]
+    },
+    "p12": {
+      "title": "Who Needs What?",
+      "text": "To make bread, you need flour. To make a flower grow, you need water. Match each thing with what it needs!",
+      "interactions": [
+        {
+          "prompt": "Tap a picture on the left, then its partner on the right.",
+          "left": {
+            "bake": "Bread",
+            "bike": "A bike",
+            "plant": "A flower"
+          },
+          "right": {
+            "bake": "Flour",
+            "bike": "A wheel",
+            "plant": "Water"
+          },
+          "correct": "Good match!",
+          "incorrect": "That’s not the right pair.",
+          "pickFirst": "Tap a picture on the left first.",
+          "done": "Everything is matched!"
+        }
+      ]
+    },
+    "p13": {
+      "title": "The Best Treasure",
+      "text": "Tonight, Léo and Emma read in the tent. Léo asks: “Which treasure can’t be bought?”",
+      "interactions": [
+        {
+          "prompt": "Which treasure costs nothing at all?",
+          "options": {
+            "time": "Time with family",
+            "toy": "A toy",
+            "candy": "Candy"
+          },
+          "correct": "Yes! Time spent together is a real treasure.",
+          "incorrect": "That can be bought… keep looking!"
+        }
+      ]
+    }
+  },
+  "chapters": {
+    "ch1": {
+      "title": "The Found Dollar",
+      "mission": "Discover how money moves around: find, count and understand."
+    },
+    "ch2": {
+      "title": "Earning Money",
+      "mission": "Help the neighbor and learn that money is earned by working."
+    },
+    "ch3": {
+      "title": "The Three Jars",
+      "mission": "Spend, save, share: put each thing in the right jar."
+    },
+    "ch4": {
+      "title": "Bonus Challenges",
+      "mission": "Run a little market, find the pairs and match the ideas!"
+    }
+  }
+}

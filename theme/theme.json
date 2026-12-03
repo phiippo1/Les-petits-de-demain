@@ -1,0 +1,70 @@
+{
+  "_aide": "Fichier de DESIGN. ChatGPT peut le modifier sans toucher au code. Chaque emplacement a un emoji par défaut (« emoji ») et une image optionnelle (« img », chemin relatif au dossier theme/). Si « img » est rempli, l'image remplace l'emoji partout dans l'application.",
+  "slots": {
+    "coin": {
+      "emoji": "🪙",
+      "img": "images/coin.svg"
+    },
+    "bill": {
+      "emoji": "💵",
+      "img": null
+    },
+    "piggybank": {
+      "emoji": "🐷",
+      "img": "images/piggybank.svg"
+    },
+    "star": {
+      "emoji": "⭐",
+      "img": "images/star.svg"
+    },
+    "starEmpty": {
+      "emoji": "☆",
+      "img": "images/starEmpty.svg"
+    },
+    "lock": {
+      "emoji": "🔒",
+      "img": null
+    },
+    "check": {
+      "emoji": "✅",
+      "img": null
+    },
+    "badge": {
+      "emoji": "🏅",
+      "img": null
+    },
+    "map": {
+      "emoji": "🗺️",
+      "img": null
+    },
+    "cardBack": {
+      "emoji": "🌱",
+      "img": null
+    },
+    "sparkle": {
+      "emoji": "✨",
+      "img": null
+    }
+  },
+  "sounds": {
+    "_aide": "Sons par défaut = synthétisés dans le navigateur (aucun fichier). Pour des sons pro, mettre un chemin relatif à theme/sounds/ (mp3, ogg ou wav).",
+    "files": {
+      "tap": null,
+      "coin": null,
+      "wrong": null,
+      "success": null,
+      "fanfare": null,
+      "flip": null
+    }
+  },
+  "confetti": {
+    "colors": [
+      "#286449",
+      "#d5a133",
+      "#e86f4a",
+      "#4a9fd8",
+      "#9b6fd6"
+    ],
+    "count": 120
+  }
+}

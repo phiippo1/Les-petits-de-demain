@@ -1,0 +1,78 @@
+/* ============================================================
+   THEME.CSS — fichier de DESIGN (ChatGPT / direction artistique)
+   Modifier ces variables change l'apparence sans toucher au code.
+   Le fichier app.css utilise uniquement ces variables.
+   ============================================================ */
+:root {
+  /* Couleurs */
+  --c-bg: #f6f1e5;            /* fond de l'application */
+  --c-surface: #ffffff;       /* cartes, pages */
+  --c-surface-2: #e8edda;     /* zone d'illustration */
+  --c-text: #263e32;
+  --c-text-soft: #52675a;
+  --c-primary: #286449;       /* boutons principaux */
+  --c-on-primary: #ffffff;
+  --c-secondary: #e7dfcb;     /* boutons secondaires */
+  --c-on-secondary: #263e32;
+  --c-accent: #d5a133;        /* focus, étoiles, surbrillance */
+  --c-highlight: #ffe9a8;     /* phrase lue */
+  --c-good: #286449;
+  --c-bad: #b4472b;
+  --c-overlay: #263e3299;
+  --c-locked: #b9b3a1;
+
+  /* Typographie */
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-title: var(--font-body);   /* ex. : "Baloo 2", cursive (ajouter @font-face ci-dessous) */
+  --fs-base: 19px;
+  --fs-base-mobile: 18px;
+
+  /* Formes */
+  --radius-s: 12px;
+  --radius-m: 14px;
+  --radius-l: 24px;
+  --shadow: 0 8px 25px #263e3215;
+
+  /* Mouvement */
+  --t-fast: .12s;
+  --t-page: .35s;
+  --t-pop: .5s;
+
+  /* Carte des chapitres */
+  --map-bg: linear-gradient(#cfe8d0, #f1ecd2);   /* ou url("../theme/images/map.jpg") */
+  --map-path: #d5a133;
+  --map-node-size: 84px;
+
+  /* Mini-jeux */
+  --game-bg: #f7f4ea;
+  --game-border: #e2dac3;
+  --scene-bg: linear-gradient(#cdeaf7, #e5f2c9 70%, #bcd98f);   /* fond par défaut des objets cachés */
+}
+
+/* Polices personnalisées : décommenter et pointer vers theme/fonts/
+@font-face { font-family: "MaPolice"; src: url("../theme/fonts/MaPolice.woff2") format("woff2"); font-display: swap; }
+*/
+/* Direction artistique : aventure ludique */
+:root{--c-bg:#fff5dc;--c-surface:#fffdf7;--c-surface-2:#e1f2f7;--c-text:#293c61;--c-text-soft:#52617c;--c-primary:#345db7;--c-secondary:#e3edff;--c-on-secondary:#294681;--c-accent:#efb82e;--c-good:#287b46;--c-bad:#b23e4b;--radius-m:20px;--radius-l:30px;--shadow:0 12px 32px #3d4c7820;--game-bg:#fff3d4;--game-border:#ead6a1;--map-bg:linear-gradient(145deg,#b9e7fa,#e1f5bc 55%,#ffdf9a);--map-path:#d59428;--font-title:ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif}
+body{background:radial-gradient(ellipse at 10% 0%,#d8edff,transparent 50%),radial-gradient(ellipse at 95% 30%,#ffe3aa,transparent 50%),var(--c-bg);min-height:100vh}
+body main{max-width:1100px;padding:clamp(12px,3vw,30px)}
+body header{padding:12px;background:#ffffffd9;border:1px solid #fff;border-radius:26px;box-shadow:var(--shadow)}
+body header .brand{font-family:var(--font-title);font-weight:900;letter-spacing:-.04em}
+body button:not(.node):not(.hid):not(.mem-card){font-weight:800;box-shadow:0 4px 0 #203e7c30;letter-spacing:-.015em}
+body button:not(.alt):not(.node):not(.hid):not(.mem-card):not(.shop-item):not(.match-item){background:linear-gradient(180deg,#527de0,#345db7)}
+body .cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));max-width:620px;margin:28px auto}
+body .card{border:5px solid #fff;border-radius:32px;background:#fffdf7;transition:transform .2s}
+body .card img{width:100%;height:auto;max-height:65vh;object-fit:contain;background:#dbeaf4;display:block}
+body .card div{padding:22px}body .card h2{font-size:clamp(24px,4vw,34px);line-height:1.15}
+body #cover img{border:6px solid white;box-shadow:var(--shadow);border-radius:30px;max-height:62vh}
+body #cover h1{max-width:650px;margin:20px auto 8px}body #coverDesc{max-width:650px;margin:14px auto}
+body article{border:4px solid #fff}body figure{background:linear-gradient(145deg,#d6edff,#e5f4c8)}
+body .mission{display:inline-block;background:#ffdf8b;color:#704b15;border-radius:30px;padding:6px 15px;font-weight:800}
+body .game{border:2px solid #f1d48a;border-radius:26px;padding:clamp(12px,2vw,22px);box-shadow:0 5px 0 #e7c87955}
+body .game .prompt{font-family:var(--font-title);font-size:1.12em;color:#35476a}
+body .pig{flex-direction:column;background:#fffaf0;padding:16px;text-align:center}body img.pig-art{width: min(180px,65%);height:auto}body .pig-info{width:100%}body .pig-amount{font-size:1.5em}
+body progress{appearance:none;border:0;height:14px;border-radius:30px;overflow:hidden;background:#e5dfd2}body progress::-webkit-progress-bar{background:#e5dfd2;border-radius:30px}body progress::-webkit-progress-value{background:linear-gradient(90deg,#4cba83,#83cf70);border-radius:30px}body progress::-moz-progress-bar{background:#4cba83;border-radius:30px}
+body .coin-row .coin-btn{flex:1;min-width:70px;background:#fff;color:#35476a;border:2px solid #f1d48a}body .coin-btn img.coin-art{width:2.5em;height:2.5em}
+body .node-icon{border:5px solid #fff;box-shadow:0 5px 0 #345db7,0 10px 18px #36577733;background:#e3edff}body .node.done .node-icon{background:#fff0b2;border-color:#fff}body .node-title{padding:5px 10px;border-radius:16px}body .map-box{border:5px solid white}
+body .mem-back{background:linear-gradient(145deg,#698be2,#345db7);border:3px solid white}body dialog{border:5px solid white;border-radius:30px;box-shadow:var(--shadow)}
+@media(max-width:650px){body header{gap:6px;padding:8px}body header button{padding:9px 11px;font-size:.85em}body .brand{display:none}body figure img{max-height:44vh}body .text{padding:16px}body nav button{flex:1}body .game{padding:12px}}

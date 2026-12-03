@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Aventures éducatives pour enfants : à lire, écouter et jouer.">
+<meta name="theme-color" content="#286449">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Les Petits de Demain</title>
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main>
+  <header>
+    <button class="alt" id="home" data-i18n="library">Bibliothèque</button>
+    <strong class="brand">🌱 Les Petits de Demain</strong>
+    <span class="tools">
+      <button class="alt icon" id="sfxBtn" aria-pressed="true" aria-label="Effets sonores">🔊</button>
+      <button class="alt icon" id="fs" data-i18n-label="fullscreen" aria-label="Plein écran">⛶</button>
+      <button class="alt icon" id="openSettings" data-i18n-label="settings" aria-label="Réglages">⚙️</button>
+    </span>
+  </header>
+
+  <section id="library" class="view" hidden><div id="libraryList" class="cards"></div></section>
+
+  <section id="cover" class="view" hidden>
+    <img id="coverImg" alt="">
+    <h1 id="coverTitle"></h1><small id="coverSub"></small>
+    <p id="coverDesc"></p>
+    <p id="coverStars" class="total" hidden></p>
+    <ul id="objectives"></ul>
+    <div class="row"><button id="start"></button><button class="alt" id="openMapBtn" data-i18n="openMap" hidden></button><button class="alt" id="restart" data-i18n="startOver" hidden></button></div>
+    <button class="alt" id="backLib" data-i18n="backToLibrary"></button>
+  </section>
+
+  <section id="map" class="view" hidden>
+    <div class="map-head"><h1 id="mapTitle"></h1><span id="mapStars" class="total"></span></div>
+    <div id="mapBox" class="map-box"></div>
+    <div class="row"><button class="alt" id="mapLib" data-i18n="backToLibrary"></button></div>
+  </section>
+
+  <section id="reader" class="view" hidden>
+    <div class="reader-top"><button class="alt" id="mapBtn">🗺️ <span data-i18n="map">Carte</span></button><progress id="progress" max="3"></progress></div>
+    <p id="mission" class="mission"></p>
+    <article id="page">
+      <figure><img id="art" alt=""></figure>
+      <div class="text">
+        <small id="count"></small>
+        <h1 id="title"></h1>
+        <div id="story"></div>
+        <div class="row"><button class="alt" id="audio"></button><button class="alt" id="repeat" hidden data-i18n="repeat"></button></div>
+        <p id="narrMsg" class="feedback" aria-live="polite"></p>
+        <div id="games"></div>
+      </div>
+    </article>
+    <nav><button class="alt" id="prev" data-i18n="prev"></button><button id="next"></button></nav>
+  </section>
+
+  <section id="error" class="view" hidden><p id="errorMsg"></p><button id="errBack" data-i18n="backToLibrary"></button></section>
+
+  <p class="foot"><small data-i18n="footer"></small></p>
+</main>
+
+<dialog id="settings">
+  <h2 data-i18n="settings"></h2>
+  <label>🌐 <span data-i18n="language"></span><select id="langSel"></select></label>
+  <label class="check"><input type="checkbox" id="bilingual"> <span data-i18n="bilingual"></span></label>
+  <small data-i18n="bilingualHelp"></small>
+  <label id="listenRow" hidden>🔊 <span data-i18n="listenIn"></span><select id="listenSel"></select></label>
+  <label>🎧 <span data-i18n="narrationMode"></span>
+    <select id="modeSel"><option value="silent"></option><option value="manual"></option><option value="auto"></option></select></label>
+  <label>⏱ <span data-i18n="speed"></span>
+    <select id="rateSel"><option value="0.7"></option><option value="0.85"></option><option value="1"></option></select></label>
+  <label class="check"><input type="checkbox" id="sfxCheck"> <span data-i18n="sfx"></span></label>
+  <button id="closeSettings" data-i18n="close"></button>
+</dialog>
+
+<dialog id="done" class="celebrate">
+  <div id="doneBadge" class="badge"></div>
+  <h2 id="doneTitle"></h2><p id="doneName"></p>
+  <div id="doneStars" class="big-stars"></div>
+  <p id="doneAll" class="feedback"></p>
+  <button id="doneNext" data-i18n="nextChapter"></button>
+  <button class="alt" id="doneReplay" data-i18n="replay"></button>
+  <button class="alt" id="doneMap" data-i18n="backToMap"></button>
+</dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
